@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doppler-geo"
+version = "0.1.0"
+description = "Geolocate an audio recording from aircraft Doppler curves and ADS-B tracks, with results for QGIS"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.6", "pyproj>=3.5"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+doppler-geo = "doppler_geo.cli:main"
+
+[tool.setuptools]
+packages = ["doppler_geo"]

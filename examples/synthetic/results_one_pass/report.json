@@ -1,0 +1,46 @@
+{
+ "crs": "EPSG:32632",
+ "speed_of_sound": 334.3184661453572,
+ "ground_alt_m": 0.0,
+ "events": [
+  "track_LN-ABC"
+ ],
+ "candidates": [
+  {
+   "rank": 1,
+   "lat": 60.220340235036126,
+   "lon": 11.05488864481463,
+   "score": 1.0,
+   "clock_offset_s": 0.0,
+   "events": [
+    {
+     "event": "track_LN-ABC",
+     "rms_hz": 0.01818202620780141,
+     "f0_hz": 95.98762387136729,
+     "time_offset_s": 0.0,
+     "cpa_distance_m": 1081.2880915568674,
+     "cpa_height_m": 601.98,
+     "cpa_time_unix": 1793530845.0289998
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "lat": 60.20500940494133,
+   "lon": 11.064991683775975,
+   "score": 1.287651229895829,
+   "clock_offset_s": 0.0,
+   "events": [
+    {
+     "event": "track_LN-ABC",
+     "rms_hz": 0.023412108408473676,
+     "f0_hz": 96.00250653232918,
+     "time_offset_s": 0.0,
+     "cpa_distance_m": 1081.8792629795337,
+     "cpa_height_m": 601.98,
+     "cpa_time_unix": 1793530844.9789999
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "mic_lat": 60.205,
+ "mic_lon": 11.065,
+ "start_utc": "2026-11-01T11:00:00.000Z",
+ "start_unix": 1793530800.0,
+ "temp_c": 5.0,
+ "flights": [
+  {
+   "name": "LN-ABC",
+   "heading": 70.0,
+   "cpa_offset": 900.0,
+   "speed": 65.0,
+   "height": 600.0,
+   "f0": 96.0,
+   "cpa_time": 45.0,
+   "track_csv": "track_LN-ABC.csv"
+  },
+  {
+   "name": "LN-XYZ",
+   "heading": 160.0,
+   "cpa_offset": -1300.0,
+   "speed": 75.0,
+   "height": 750.0,
+   "f0": 118.0,
+   "cpa_time": 135.0,
+   "track_csv": "track_LN-XYZ.csv"
+  }
+ ]
+}

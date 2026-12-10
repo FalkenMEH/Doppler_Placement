@@ -1,0 +1,27 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "rank": 1,
+    "score": 1.0,
+    "lat": 60.204998,
+    "lon": 11.065001,
+    "track_LN-ABC_rms_hz": 0.024,
+    "track_LN-ABC_f0_hz": 96.003,
+    "track_LN-ABC_cpa_m": 1083.0,
+    "track_LN-XYZ_rms_hz": 0.03,
+    "track_LN-XYZ_f0_hz": 117.994,
+    "track_LN-XYZ_cpa_m": 1499.4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.065000804762912,
+     60.20499769298692
+    ]
+   }
+  }
+ ]
+}

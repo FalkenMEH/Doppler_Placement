@@ -1,0 +1,43 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "rank": 1,
+    "score": 1.0,
+    "lat": 60.22034,
+    "lon": 11.054889,
+    "track_LN-ABC_rms_hz": 0.018,
+    "track_LN-ABC_f0_hz": 95.988,
+    "track_LN-ABC_cpa_m": 1081.3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.05488864481463,
+     60.220340235036126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "rank": 2,
+    "score": 1.2877,
+    "lat": 60.205009,
+    "lon": 11.064992,
+    "track_LN-ABC_rms_hz": 0.023,
+    "track_LN-ABC_f0_hz": 96.003,
+    "track_LN-ABC_cpa_m": 1081.9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.064991683775975,
+     60.20500940494133
+    ]
+   }
+  }
+ ]
+}
